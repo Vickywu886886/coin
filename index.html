@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kurt's Coin Collection - Rare & Valuable Coins</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-coins"></i>
+                <span>Kurt's Coin Collection</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-cart">
+                <a href="#" class="cart-icon" id="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Discover Rare & Valuable Coins</h1>
+            <p>Explore our curated collection of historical and collectible coins from around the world</p>
+            <div class="hero-buttons">
+                <a href="gallery.html" class="btn btn-primary">Browse Collection</a>
+                <a href="about.html" class="btn btn-secondary">Learn More</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="coin-showcase">
+                <div class="coin coin-1"></div>
+                <div class="coin coin-2"></div>
+                <div class="coin coin-3"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Coins -->
+    <section class="featured">
+        <div class="container">
+            <h2>Featured Coins</h2>
+            <div class="coins-grid">
+                <div class="coin-card" data-id="1">
+                    <div class="coin-image">
+                        <img src="https://images.unsplash.com/photo-1610375461365-dc3c5b3c3b3b?w=400&h=400&fit=crop" alt="Gold Coin">
+                        <div class="coin-overlay">
+                            <button class="btn-quick-view">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="coin-info">
+                        <h3>Ancient Roman Gold Coin</h3>
+                        <p class="coin-description">Authentic Roman gold coin from the 1st century AD</p>
+                        <div class="coin-price">$2,500</div>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="coin-card" data-id="2">
+                    <div class="coin-image">
+                        <img src="https://images.unsplash.com/photo-1584302179602-e4c3d3fd629d?w=400&h=400&fit=crop" alt="Silver Coin">
+                        <div class="coin-overlay">
+                            <button class="btn-quick-view">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="coin-info">
+                        <h3>Morgan Silver Dollar</h3>
+                        <p class="coin-description">Rare 1878 Morgan silver dollar in excellent condition</p>
+                        <div class="coin-price">$1,200</div>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="coin-card" data-id="3">
+                    <div class="coin-image">
+                        <img src="https://images.unsplash.com/photo-1610375461365-dc3c5b3c3b3b?w=400&h=400&fit=crop" alt="Copper Coin">
+                        <div class="coin-overlay">
+                            <button class="btn-quick-view">Quick View</button>
+                        </div>
+                    </div>
+                    <div class="coin-info">
+                        <h3>Greek Drachma</h3>
+                        <p class="coin-description">Ancient Greek silver drachma from 400 BC</p>
+                        <div class="coin-price">$800</div>
+                        <button class="btn-add-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="view-all">
+                <a href="gallery.html" class="btn btn-outline">View All Coins</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories">
+        <div class="container">
+            <h2>Browse by Category</h2>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <i class="fas fa-crown"></i>
+                    <h3>Gold Coins</h3>
+                    <p>Precious gold coins from various eras</p>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-coins"></i>
+                    <h3>Silver Coins</h3>
+                    <p>Historical silver coins and bullion</p>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-landmark"></i>
+                    <h3>Ancient Coins</h3>
+                    <p>Coins from ancient civilizations</p>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-star"></i>
+                    <h3>Rare Coins</h3>
+                    <p>Limited edition and rare collectibles</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shopping Cart Modal -->
+    <div class="cart-modal" id="cart-modal">
+        <div class="cart-content">
+            <div class="cart-header">
+                <h3>Shopping Cart</h3>
+                <button class="close-cart" id="close-cart">&times;</button>
+            </div>
+            <div class="cart-items" id="cart-items">
+                <!-- Cart items will be dynamically added here -->
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <span id="cart-total">$0.00</span>
+                </div>
+                <button class="btn btn-primary" id="checkout-btn">Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quick View Modal -->
+    <div class="quick-view-modal" id="quick-view-modal">
+        <div class="quick-view-content">
+            <button class="close-quick-view" id="close-quick-view">&times;</button>
+            <div class="quick-view-details" id="quick-view-details">
+                <!-- Quick view details will be dynamically added here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Kurt's Coin Collection</h3>
+                    <p>Your trusted source for rare and valuable coins from around the world.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-phone"></i> (555) 123-4567</p>
+                    <p><i class="fas fa-envelope"></i> info@coincollection.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Coin Street, City, State</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Coin Collection. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html> 
